@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ptpunyapeluangstudio-arch.github.io/cita-wisata-nusantara/sitemap.xml
